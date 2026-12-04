@@ -5,7 +5,7 @@ class Solution {
         for (int i = 0; i < arr1.length; i++) {
             sub = Integer.MAX_VALUE;
             for (int j = 0; j < arr2.length; j++) {
-                int diff = Math.abs(arr1[i] - arr2[j]);
+                int diff = Math.abs(arr1[i] - arr2[j]);//difference find panni min distance ah sub la store panran, because nearest value gives the minimum distance
                 if (diff < sub) {
                     sub = diff;
                 }
