@@ -25,6 +25,7 @@ class Solution {
             }
             min = Math.min(min, diff);
         }
+
         return ans;
     }
 }
