@@ -1,3 +1,24 @@
+// class Solution{  ///time complexity
+//      public String longestPalindrome(String s){
+//         String res="";
+//         for(int i=0;i<s.length();i++){
+//             for(int j=i;j<s.length();j++){
+//                 String s1=s.substring(i,j+1);
+//                 StringBuilder sb=new StringBuilder(s1);
+//                 String s2=sb.reverse().toString();
+//                 if(s1.equals(s2)){
+//                     if(s1.length()>res.length()){
+//                         res=s1;
+//                     }
+//                 }
+//             }
+//         }
+//         return res;
+//      }
+// }
+
+
+
 class Solution {
     boolean ispali(String s,int i,int j){
         while(i<j){
