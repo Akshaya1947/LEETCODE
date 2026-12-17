@@ -1,12 +1,12 @@
 class Solution {
-    public int maxArea(int[] h) {
-        int i=0,j=h.length-1,maxi=0;
+    public int maxArea(int[] height) {
+        int i=0,j=height.length-1,max=0;
         while(i<j){
-            int curr=Math.min(h[i],h[j])*(j-i);
-            maxi=Math.max(maxi,curr);
-            if(h[i]<h[j])i++;
+            int curr = Math.min(height[i],height[j])*(j-i);//min ah find panni athula evalo fill pana mudoyum (i mean evalo space iruku naduvula nu pakurom) athuku tha j-i
+            max=Math.max(curr,max);
+            if(height[i]<height[j])i++;
             else j--;
-    }
-    return maxi;
+        }
+        return max;
     }
 }
